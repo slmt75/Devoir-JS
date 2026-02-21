@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Missions-JS </title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body { 
+            background-color: #3f2e41; 
+            font-family: 'Poppins', sans-serif; /* Application de la nouvelle police */
+            display: flex; 
+            flex-direction: column; 
+            align-items: center; 
+            justify-content: center; 
+            height: 100vh; 
+            margin: 0; 
+        }
+
+        h1 { 
+            color: #9295b4; 
+            margin-bottom: 30px; 
+            font-weight: 700; 
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .menu { 
+            display: flex; 
+            flex-direction: column; 
+            gap: 15px; 
+        }
+
+        .btn { 
+            background-color: #1a484f; 
+            color: white; 
+            padding: 15px 40px; 
+            text-decoration: none; 
+            border-radius: 50px; 
+            font-weight: 600; 
+            text-align: center; 
+            min-width: 280px; 
+            transition: all 0.3s ease; 
+            box-shadow: 0 4px 15px rgba(142, 36, 170, 0.3); 
+        }
+
+        .btn:hover { 
+            background-color: #8e4e33; 
+            transform: translateY(-3px) scale(1.02); 
+            box-shadow: 0 6px 20px rgba(106, 27, 154, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <h1> Missions-JS </h1>
+    <div class="menu">
+        <a href="mission1-mot/index.html" class="btn">La Mission 1 : Mot plus long</a>
+        <a href="mission2-palindrome/index.html" class="btn">La Mission 2 : Palindrome</a>
+        <a href="mission3-pyramide/index.html" class="btn">La Mission 3 : Pyramide</a>
+        <a href="mission4-tirage/index.html" class="btn">La Mission 4 : Tirage au sort</a>
+    </div>
+</body>
+</html>
